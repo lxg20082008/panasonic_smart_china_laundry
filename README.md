@@ -1,5 +1,13 @@
 # 松下智能家电 洗衣/烘护 接入（Panasonic Smart China Laundry）
 
+> ⚠️ **本项目已弃用（Deprecated）**
+>
+> 本集成（监控 + 控制版）的洗衣机（0600）/ 烘护机（0610）能力，已被全品类集成 [dkong5ssss/panasonic_smart_china](https://github.com/dkong5ssss/panasonic_smart_china) 完整覆盖并超越（同一账号一条集成、含控制、覆盖 10 大品类）。
+>
+> 本仓库对 `0600`/`0610` 的实机逆向与控制抓包成果已被其吸收（见其 README「致谢」）。**建议迁移**到 [dkong5ssss/panasonic_smart_china](https://github.com/dkong5ssss/panasonic_smart_china)，登录后直接勾选洗衣机/烘护机即可。
+>
+> 本仓库保留代码与历史供协议逆向参考，不再维护，issue/PR 不再处理。
+
 将「松下智能家电」App（中国区）中的**洗衣机**和**烘护机**接入 Home Assistant，支持**状态监控 + 云端控制**。
 
 - **集成域名**：`panasonic_smart_china_laundry`
