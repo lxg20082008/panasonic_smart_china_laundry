@@ -298,8 +298,8 @@ class PanasonicLaundrySensor(SensorEntity):
         if num is None:
             return None
         if self._spec.device_class == SensorDeviceClass.DURATION:
-            # 分钟 → 小时（HA duration 单位）
-            return num / 60
+            # 协议原值就是分钟，单位也声明为 min，直接返回
+            return num
         return num
 
 
